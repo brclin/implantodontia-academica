@@ -168,8 +168,22 @@ footer a{color:#9fd3d9}
 
   <section id="referencias" aria-labelledby="referencias-titulo">
     <h2 id="referencias-titulo">Referências e leituras recomendadas</h2>
-    <p class="section-sub">Bloco editável pelo professor no código da página, no array ARTIGOS. Os itens abaixo são exemplos marcados para preenchimento, sem artigo ou DOI inventado.</p>
+    <p class="section-sub">Leituras selecionadas com link público conferido no PubMed. Cada resumo é uma orientação de estudo, sem substituir a leitura do artigo completo.</p>
+    <h3>Produção do curador</h3>
+    <p class="section-sub">Artigos publicados com coautoria do Prof. Dr. Laércio Lima e link público conferido. Congresso aprovado e revisão ainda não submetida não entram nesta lista como artigo publicado.</p>
+    <div id="curador-lista"></div>
+    <h3>Leituras clássicas e revisões recomendadas</h3>
     <div id="artigos-lista"></div>
+  </section>
+
+  <section id="colaboracao" aria-labelledby="colaboracao-titulo">
+    <h2 id="colaboracao-titulo">Colaboração da turma</h2>
+    <p class="section-sub">Aluno, achou um artigo interessante para este espaço? Sugira para curadoria do professor. Nada é publicado automaticamente: só entra artigo com link público conferido, relevância para implantodontia e aprovação do Prof. Dr. Laércio Lima.</p>
+    <div class="acoes">
+      <a class="btn btn-primary" href="https://wa.me/5596981463313?text=Ol%C3%A1%2C%20professor%20La%C3%A9rcio.%20Quero%20sugerir%20um%20artigo%20para%20o%20Portal%20Acad%C3%AAmico%20de%20Implantodontia.%0A%0ANome%3A%0ATurma%3A%0AT%C3%ADtulo%20do%20artigo%3A%0AAutores%3A%0AAno%3A%0ALink%20p%C3%BAblico%20ou%20DOI%3A%0AM%C3%B3dulo%20relacionado%3A%0APor%20que%20achei%20relevante%3A" target="_blank" rel="noopener">Sugerir artigo pelo WhatsApp</a>
+      <a class="btn btn-ghost" href="https://github.com/brclin/implantodontia-academica/issues" target="_blank" rel="noopener">Sugerir pelo GitHub</a>
+    </div>
+    <p>Na sugestão, informe título, autores, ano, link público ou DOI, módulo relacionado, por que você achou relevante, seu nome e sua turma. Não envie dado de paciente nem informação sensível.</p>
   </section>
 
 </main>
@@ -211,80 +225,80 @@ const CARDS = [
   {modulo:"Biologia Óssea e Osseointegração", titulo:"Osseointegração: o que realmente fixa o implante",
    conceito:"Contato direto entre osso vivo e superfície do implante, sem tecido fibroso interposto, construído durante a cicatrização.",
    pratica:"Estabilidade primária segura o implante no início. A estabilidade biológica vem depois, com a formação óssea. Confundir as duas fases leva a carga precoce indevida.",
-   referencia:"Espaço para referência do professor: cole aqui o artigo, DOI ou link do PubMed."},
+   referencia:"Leitura: Brånemark, 1983. <a href='https://pubmed.ncbi.nlm.nih.gov/6352924/' target='_blank' rel='noopener'>PubMed PMID 6352924</a>."},
   {modulo:"Biologia Óssea e Osseointegração", titulo:"Qualidade e quantidade óssea no planejamento",
    conceito:"Densidade, altura e espessura do rebordo determinam desenho do implante, protocolo de perfuração e necessidade de enxerto.",
    pratica:"Osso muito denso pede cuidado com aquecimento na perfuração. Osso pouco denso pede desenho e subpreparo pensados para estabilidade, sempre com irrigação e controle de velocidade.",
-   referencia:"Espaço para referência do professor: cole aqui o artigo, DOI ou link do PubMed."},
+   referencia:"Leitura: Jacobs e Quirynen, 2014, sobre tomografia de feixe cônico. <a href='https://pubmed.ncbi.nlm.nih.gov/25123769/' target='_blank' rel='noopener'>PubMed PMID 25123769</a>."},
   {modulo:"Biologia Óssea e Osseointegração", titulo:"Mucosa queratinizada e selamento peri-implantar",
    conceito:"Faixa de mucosa queratinizada ao redor do implante ajuda no selamento, na higiene e na estabilidade dos tecidos moles.",
    pratica:"Avalie fenótipo tecidual antes da cirurgia. Tecido fino e sem queratinização pede planejamento de manejo de tecidos moles, não improviso no pós-operatório.",
-   referencia:"Espaço para referência do professor: cole aqui o artigo, DOI ou link do PubMed."},
+   referencia:"Leitura: Ravidà e colaboradores, 2022, mucosa queratinizada. <a href='https://pubmed.ncbi.nlm.nih.gov/35298862/' target='_blank' rel='noopener'>PubMed PMID 35298862</a>."},
 
   {modulo:"Diagnóstico, Planejamento e Tomografia", titulo:"Planejamento reverso: comece pela prótese",
    conceito:"A posição do implante nasce da posição planejada do dente na prótese, e não apenas de onde há osso disponível.",
    pratica:"Guia cirúrgico, enceramento e análise do espaço protético vêm antes da escolha do implante. Implante bem fixado no lugar errado é problema protético permanente.",
-   referencia:"Espaço para referência do professor: cole aqui o artigo, DOI ou link do PubMed."},
+   referencia:"Leitura: Tahmaseb e colaboradores, 2014, cirurgia guiada. <a href='https://pubmed.ncbi.nlm.nih.gov/24660188/' target='_blank' rel='noopener'>PubMed PMID 24660188</a>."},
   {modulo:"Diagnóstico, Planejamento e Tomografia", titulo:"Tomografia computadorizada de feixe cônico",
    conceito:"Imagem tridimensional para medir altura, espessura, densidade aparente e relação com estruturas nobres como canal mandibular e seio maxilar.",
    pratica:"Tomografia não substitui exame clínico. Confira cortes nos três planos, calibre a leitura com o exame físico e registre as medidas no planejamento do caso.",
-   referencia:"Espaço para referência do professor: cole aqui o artigo, DOI ou link do PubMed."},
+   referencia:"Leitura: Jacobs e Quirynen, 2014. <a href='https://pubmed.ncbi.nlm.nih.gov/25123769/' target='_blank' rel='noopener'>PubMed PMID 25123769</a>."},
   {modulo:"Diagnóstico, Planejamento e Tomografia", titulo:"Anamnese sistêmica que muda a conduta",
    conceito:"Diabetes, tabagismo, doenças ósseas, imunossupressão e medicamentos de alerta influenciam indicação, tempo cirúrgico e acompanhamento.",
    pratica:"Pergunte nome, dose e tempo de uso de cada medicamento. Diante de bisfosfonato ou anticoagulante, avalie o caso e envolva o médico assistente quando indicado.",
-   referencia:"Espaço para referência do professor: cole aqui o artigo, DOI ou link do PubMed."},
+   referencia:"Leitura: Al Ansari e colaboradores, 2022, diabetes e implantes. <a href='https://pubmed.ncbi.nlm.nih.gov/35591561/' target='_blank' rel='noopener'>PubMed PMID 35591561</a>."},
 
   {modulo:"Técnica Cirúrgica", titulo:"Estabilidade primária e torque de inserção",
    conceito:"Travamento mecânico inicial do implante no leito ósseo, percebido no torque de inserção e em testes de estabilidade.",
    pratica:"Torque alto não é troféu. Torque excessivo pode comprimir osso e prejudicar a cicatrização. Registre o torque final e relacione com a decisão de carga do protocolo da turma.",
-   referencia:"Espaço para referência do professor: cole aqui o artigo, DOI ou link do PubMed."},
+   referencia:"Leitura: Javed e colaboradores, 2013, estabilidade primária. <a href='https://pubmed.ncbi.nlm.nih.gov/24381734/' target='_blank' rel='noopener'>PubMed PMID 24381734</a>."},
   {modulo:"Técnica Cirúrgica", titulo:"Perfuração com irrigação e controle térmico",
    conceito:"Sequência de brocas com irrigação abundante para preparar o leito sem aquecer o osso além do limite de viabilidade celular.",
    pratica:"Broca cega, pressão excessiva e pouca irrigação aquecem o leito. Confira afiação, velocidade e fluxo de soro antes de começar, não durante o problema.",
-   referencia:"Espaço para referência do professor: cole aqui o artigo, DOI ou link do PubMed."},
+   referencia:"Leitura: Javed e colaboradores, 2013. <a href='https://pubmed.ncbi.nlm.nih.gov/24381734/' target='_blank' rel='noopener'>PubMed PMID 24381734</a>."},
   {modulo:"Técnica Cirúrgica", titulo:"Deiscência e fenestração: reconhecer e decidir",
    conceito:"Deiscência é exposição da superfície do implante na crista. Fenestração é janela óssea lateral com crista preservada.",
    pratica:"Meça e fotografe o defeito, avalie necessidade de enxerto e membrana conforme o protocolo e registre a decisão no prontuário com justificativa.",
-   referencia:"Espaço para referência do professor: cole aqui o artigo, DOI ou link do PubMed."},
+   referencia:"Leitura: Wessing e colaboradores, 2018, regeneração óssea guiada. <a href='https://pubmed.ncbi.nlm.nih.gov/28938035/' target='_blank' rel='noopener'>PubMed PMID 28938035</a>."},
 
   {modulo:"Prótese sobre Implante", titulo:"Platform switching e espaço biológico",
    conceito:"Componente protético de diâmetro menor que a plataforma do implante, afastando a junção da crista óssea e ajudando a preservar o osso marginal.",
    pratica:"Escolha componente compatível com o sistema e confira assentamento radiográfico. Componente mal assentado simula falha biológica que é, na verdade, mecânica.",
-   referencia:"Espaço para referência do professor: cole aqui o artigo, DOI ou link do PubMed."},
+   referencia:"Leitura: Atieh e colaboradores, 2010, platform switching. <a href='https://pubmed.ncbi.nlm.nih.gov/20575657/' target='_blank' rel='noopener'>PubMed PMID 20575657</a>."},
   {modulo:"Prótese sobre Implante", titulo:"Prótese protocolo e conceito All-on-4",
    conceito:"Reabilitação fixa de arcada completa sobre implantes, classicamente quatro implantes com os posteriores inclinados para aproveitar osso disponível.",
    pratica:"Indicação depende de quantidade e qualidade óssea, espaço protético, oclusão e capacidade de higiene e manutenção do paciente. Nem toda arcada é caso de protocolo imediato.",
-   referencia:"Espaço para referência do professor: cole aqui o artigo, DOI ou link do PubMed."},
+   referencia:"Leitura: Malo e colaboradores, 2011, All-on-4 em mandíbula. <a href='https://pubmed.ncbi.nlm.nih.gov/21357865/' target='_blank' rel='noopener'>PubMed PMID 21357865</a>."},
   {modulo:"Prótese sobre Implante", titulo:"Carga imediata: critério, não pressa",
    conceito:"Instalação da prótese provisória em curto prazo após a cirurgia, quando estabilidade e condições oclusais permitem.",
    pratica:"Carga imediata exige estabilidade primária adequada, controle oclusal e paciente orientado. Sem critério, o provisório vira sobrecarga e compromete a osseointegração.",
-   referencia:"Espaço para referência do professor: cole aqui o artigo, DOI ou link do PubMed."},
+   referencia:"Leitura: Sanz-Sánchez e colaboradores, 2015, carga imediata. <a href='https://pubmed.ncbi.nlm.nih.gov/24917174/' target='_blank' rel='noopener'>PubMed PMID 24917174</a>."},
 
   {modulo:"Complicações e Peri-implantite", titulo:"Mucosite peri-implantar: fase reversível",
    conceito:"Inflamação dos tecidos moles ao redor do implante, com sangramento à sondagem, sem perda óssea progressiva além da remodelação inicial.",
    pratica:"Mucosite é janela de intervenção: remoção de biofilme, ajuste de higiene e revisão de fatores retentivos. Tratar cedo evita evolução para peri-implantite.",
-   referencia:"Espaço para referência do professor: cole aqui o artigo, DOI ou link do PubMed."},
+   referencia:"Leitura: Berglundh e colaboradores, 2018, consenso de doenças peri-implantares. <a href='https://pubmed.ncbi.nlm.nih.gov/29926491/' target='_blank' rel='noopener'>PubMed PMID 29926491</a>."},
   {modulo:"Complicações e Peri-implantite", titulo:"Peri-implantite: diagnóstico com sondagem e imagem",
    conceito:"Inflamação com perda óssea progressiva ao redor do implante, associada a biofilme, histórico periodontal e fatores de risco do paciente.",
    pratica:"Compare sondagem e radiografia com registros anteriores do mesmo implante. Sem linha de base, qualquer medida isolada vira chute diagnóstico.",
-   referencia:"Espaço para referência do professor: cole aqui o artigo, DOI ou link do PubMed."},
+   referencia:"Leitura: Berglundh e colaboradores, 2018. <a href='https://pubmed.ncbi.nlm.nih.gov/29926491/' target='_blank' rel='noopener'>PubMed PMID 29926491</a>."},
   {modulo:"Complicações e Peri-implantite", titulo:"Manutenção peri-implantar programada",
    conceito:"Revisões periódicas com sondagem, controle de biofilme, avaliação protética e imagem quando indicada.",
    pratica:"Paciente de implante sem manutenção é complicação anunciada. Agende retorno já na entrega da prótese e registre parâmetros para comparação futura.",
-   referencia:"Espaço para referência do professor: cole aqui o artigo, DOI ou link do PubMed."},
+   referencia:"Leitura: Berglundh e colaboradores, 2018. <a href='https://pubmed.ncbi.nlm.nih.gov/29926491/' target='_blank' rel='noopener'>PubMed PMID 29926491</a>."},
 
   {modulo:"Farmacologia, Biossegurança e Sedação e Laserterapia", titulo:"Biossegurança cirúrgica sem atalho",
    conceito:"Barreiras, campo estéril, instrumental processado e fluxo de material reduzem contaminação do leito cirúrgico.",
    pratica:"Confira validade e integridade dos pacotes antes de abrir. Quebrou a cadeia estéril, reconheça, troque o material e registre. Pressa não esteriliza.",
-   referencia:"Espaço para referência do professor: cole aqui o artigo, DOI ou link do PubMed."},
+   referencia:"Leitura: Romandini e colaboradores, 2019, profilaxia antibiótica. <a href='https://pubmed.ncbi.nlm.nih.gov/30729548/' target='_blank' rel='noopener'>PubMed PMID 30729548</a>."},
   {modulo:"Farmacologia, Biossegurança e Sedação e Laserterapia", titulo:"Sedação consciente com óxido nitroso",
    conceito:"Técnica de controle de ansiedade em que o paciente permanece acordado, responsivo e com reflexos preservados, quando bem indicada e monitorada.",
    pratica:"Indicação, contraindicações e monitorização seguem protocolo e habilitação específica. Sedação não compensa anestesia local mal executada.",
-   referencia:"Espaço para referência do professor: cole aqui o artigo, DOI ou link do PubMed."},
+   referencia:"Leitura de apoio sobre ansiedade e sedação deve seguir o protocolo da instituição e a habilitação do profissional. Sugira artigo pela seção Colaboração da turma para curadoria."},
   {modulo:"Farmacologia, Biossegurança e Sedação e Laserterapia", titulo:"Laserterapia de baixa potência no pós-operatório",
    conceito:"Recurso complementar estudado para modulação inflamatória, conforto e cicatrização, com parâmetros dependentes do equipamento e do objetivo.",
    pratica:"Laser é coadjuvante, não substitui técnica cirúrgica, sutura bem feita e orientação pós-operatória. Registre parâmetros utilizados no prontuário.",
-   referencia:"Espaço para referência do professor: cole aqui o artigo, DOI ou link do PubMed."}
+   referencia:"Leitura: Prados-Frutos e colaboradores, 2016, laser de baixa potência. <a href='https://pubmed.ncbi.nlm.nih.gov/26754180/' target='_blank' rel='noopener'>PubMed PMID 26754180</a>."}
 ];
 
 const GLOSSARIO = [
@@ -337,22 +351,105 @@ const CHECKLIST = [
   ]}
 ];
 
-/* Referências: exemplos para o professor preencher.
-   Substitua titulo, autores, ano, resumo e link por leituras
-   oficiais conferidas. Não publique DOI sem conferir. */
+/* Referências conferidas em fonte pública em 27/12/2026.
+   PubMed para os artigos internacionais e página da revista
+   ou DOI para a produção do curador. Não publique DOI sem conferir. */
+const ARTIGOS_CURADOR = [
+  {etiqueta:"Produção do curador, artigo publicado", titulo:"Fatores que interferem na osseointegração dos implantes dentários: uma abordagem contemporânea",
+   meta:"Barbosa RI e colaboradores, com Laércio Pereira de Lima como coautor. Revista CPAQV, 2024. DOI 10.36692/V16N2-48R",
+   resumo:"Revisão sobre fatores biológicos, cirúrgicos e do paciente que influenciam a osseointegração. Boa leitura para ligar o módulo de biologia óssea com decisões de planejamento.",
+   link:"https://doi.org/10.36692/V16N2-48R", linkTexto:"Abrir pelo DOI"},
+  {etiqueta:"Produção do curador, artigo publicado", titulo:"Carga imediata em implantes dentários: avaliação dos resultados clínicos e biológicos a curto e a longo prazo",
+   meta:"Araújo WP e colaboradores, com Laércio Pereira de Lima e Julhine Silva Lima como coautores. Brazilian Journal of Implantology and Health Sciences, 2024. DOI 10.36557/2674-8169.2024v6n7p842-853",
+   resumo:"Revisão dos resultados clínicos e biológicos da carga imediata, com atenção à seleção criteriosa do caso e ao acompanhamento. Compare com a revisão sistemática de Sanz-Sánchez e colaboradores na lista abaixo.",
+   link:"https://bjihs.emnuvens.com.br/bjihs/article/view/2536", linkTexto:"Abrir artigo na revista"},
+  {etiqueta:"Produção do curador, artigo publicado", titulo:"Impacto da superfície do implante na estabilidade inicial e a longo prazo: uma análise comparativa",
+   meta:"Morales LGS e colaboradores, com Laércio Pereira de Lima e Julhine Silva Lima como coautores. Brazilian Journal of Implantology and Health Sciences, 2024. DOI 10.36557/2674-8169.2024v6n6p974-983",
+   resumo:"Análise comparativa de superfícies de implante e sua relação com estabilidade inicial e manutenção ao longo do tempo. Útil para discutir desenho, superfície e protocolo de perfuração sem transformar marca em evidência.",
+   link:"https://doi.org/10.36557/2674-8169.2024v6n6p974-983", linkTexto:"Abrir pelo DOI"},
+  {etiqueta:"Produção do curador, artigo publicado", titulo:"Perspectiva atual da utilização da plaqueta rica em fibrina em cirurgia oral",
+   meta:"Morales LGS e colaboradores, com Laércio Pereira de Lima e Julhine Silva Lima como coautores. Revista CPAQV, 2024. DOI 10.36692/V16N1-85R",
+   resumo:"Revisão integrativa sobre plaqueta rica em fibrina em cirurgia oral. Leia como recurso complementar e confira sempre indicação, protocolo de obtenção e limite da evidência para cada uso.",
+   link:"https://doi.org/10.36692/V16N1-85R", linkTexto:"Abrir pelo DOI"},
+  {etiqueta:"Produção do curador, artigo publicado", titulo:"Manejo cirúrgico da anquilose temporomandibular: evidências atuais e perspectivas terapêuticas",
+   meta:"Lima LP e colaboradores. Lumen et Virtus, 2026. DOI 10.56238/levv17n62-025",
+   resumo:"Revisão integrativa com o curador como primeiro autor, sobre modalidades cirúrgicas, função, recidiva e reabilitação na anquilose temporomandibular. Entra como produção cirúrgica do curador, fora do núcleo de implantodontia.",
+   link:"https://periodicos.newsciencepubl.com/LEV/en/article/view/13786", linkTexto:"Abrir artigo na revista"},
+  {etiqueta:"Currículo do curador", titulo:"Currículo Lattes do Prof. Dr. Laércio Lima",
+   meta:"Plataforma Lattes, CNPq",
+   resumo:"Fonte oficial para conferir formação, atuação e produção registrada do curador. Trabalho aceito em congresso e revisão ainda não submetida não são apresentados aqui como artigo publicado.",
+   link:"https://lattes.cnpq.br/7681701364919448", linkTexto:"Abrir Lattes"}
+];
+
 const ARTIGOS = [
-  {etiqueta:"Exemplo para preencher", titulo:"Título do artigo ou revisão sistemática da turma",
-   meta:"Autores, periódico e ano a preencher pelo professor",
-   resumo:"Resumo de estudo em três linhas: pergunta do artigo, achado principal e o que muda na prática clínica do aluno.",
-   link:"", linkTexto:"Cole aqui o link do PubMed ou DOI conferido"},
-  {etiqueta:"Exemplo para preencher", titulo:"Seminário do módulo: tema a definir",
-   meta:"Turma, data e responsável a preencher pelo professor",
-   resumo:"Espaço para registrar a conclusão do seminário e a leitura obrigatória da semana seguinte.",
-   link:"", linkTexto:"Cole aqui o link da leitura oficial"},
-  {etiqueta:"Exemplo para preencher", titulo:"Protocolo clínico da instituição",
-   meta:"Documento interno a preencher pelo professor",
-   resumo:"Espaço para linkar o protocolo vigente de planejamento, cirurgia ou manutenção usado nas clínicas da escola.",
-   link:"", linkTexto:"Cole aqui o link do documento oficial"}
+  {etiqueta:"Osseointegração, clássico", titulo:"Osseointegration and its experimental background",
+   meta:"Brånemark PI. Journal of Prosthetic Dentistry, 1983. PMID 6352924. DOI 10.1016/s0022-3913(83)80101-2",
+   resumo:"Texto clássico que apresenta a base experimental da osseointegração. Comece por ele para entender por que contato ósseo direto virou fundamento da implantodontia moderna.",
+   link:"https://pubmed.ncbi.nlm.nih.gov/6352924/", linkTexto:"Abrir no PubMed"},
+  {etiqueta:"Diagnóstico e tomografia", titulo:"Dental cone beam computed tomography: justification for use in planning oral implant placement",
+   meta:"Jacobs R, Quirynen M. Periodontology 2000, 2014. PMID 25123769. DOI 10.1111/prd.12051",
+   resumo:"Revisão sobre quando a tomografia de feixe cônico se justifica no planejamento de implantes e como ela ajuda no diagnóstico e na transferência para cirurgia e prótese. Reforça que imagem boa não dispensa justificativa e otimização.",
+   link:"https://pubmed.ncbi.nlm.nih.gov/25123769/", linkTexto:"Abrir no PubMed"},
+  {etiqueta:"Planejamento e cirurgia guiada", titulo:"Computer technology applications in surgical implant dentistry: a systematic review",
+   meta:"Tahmaseb A, Wismeijer D, Coucke W, Derksen W. International Journal of Oral and Maxillofacial Implants, 2014. PMID 24660188. DOI 10.11607/jomi.2014suppl.g1.2",
+   resumo:"Revisão sistemática da precisão e do desempenho clínico da cirurgia guiada estática. Mostra erro médio mensurável na entrada e no ápice, lembrando que guia melhora transferência, mas não elimina margem de segurança.",
+   link:"https://pubmed.ncbi.nlm.nih.gov/24660188/", linkTexto:"Abrir no PubMed"},
+  {etiqueta:"Estabilidade primária", titulo:"Role of primary stability for successful osseointegration of dental implants: factors of influence and evaluation",
+   meta:"Javed F, Ahmed HB, Crespi R, Romanos GE. Interventional Medicine and Applied Science, 2013. PMID 24381734. DOI 10.1556/IMAS.5.2013.4.3",
+   resumo:"Revisão dos fatores que influenciam a estabilidade primária, como qualidade óssea, geometria do implante e técnica cirúrgica. Texto completo gratuito no PubMed Central.",
+   link:"https://pmc.ncbi.nlm.nih.gov/articles/PMC3873594/", linkTexto:"Abrir texto completo gratuito"},
+  {etiqueta:"Carga imediata", titulo:"Clinical efficacy of immediate implant loading protocols compared to conventional loading depending on the type of the restoration: a systematic review",
+   meta:"Sanz-Sánchez I, Sanz-Martín I, Figuero E, Sanz M. Clinical Oral Implants Research, 2015. PMID 24917174. DOI 10.1111/clr.12428",
+   resumo:"Revisão sistemática de ensaios randomizados comparando carga imediata e convencional conforme o tipo de restauração. Sobrevivência alta nos dois grupos, com risco de falha maior na carga imediata, o que exige critério de seleção.",
+   link:"https://pubmed.ncbi.nlm.nih.gov/24917174/", linkTexto:"Abrir no PubMed"},
+  {etiqueta:"Implante imediato", titulo:"A systematic review on survival and success rates of implants placed immediately into fresh extraction sockets after at least 1 year",
+   meta:"Lang NP, Pun L, Lau KY, Li KY, Wong MCM. Clinical Oral Implants Research, 2012. PMID 22211305. DOI 10.1111/j.1600-0501.2011.02372.x",
+   resumo:"Revisão sistemática de implantes instalados em alvéolos frescos, com sobrevivência e complicações biológicas, técnicas e estéticas. Boa base para discutir indicação e risco em área estética.",
+   link:"https://pubmed.ncbi.nlm.nih.gov/22211305/", linkTexto:"Abrir no PubMed"},
+  {etiqueta:"Protocolo All-on-4", titulo:"A longitudinal study of the survival of All-on-4 implants in the mandible with up to 10 years of follow-up",
+   meta:"Malo P, de Araújo Nobre M, Lopes A, Moss SM, Molina GJ. Journal of the American Dental Association, 2011. PMID 21357865. DOI 10.14219/jada.archive.2011.0170",
+   resumo:"Estudo longitudinal do conceito All-on-4 em mandíbula edêntula, com acompanhamento de até dez anos. Leia observando que é coorte do centro que desenvolveu o conceito e restrita à mandíbula.",
+   link:"https://pubmed.ncbi.nlm.nih.gov/21357865/", linkTexto:"Abrir no PubMed"},
+  {etiqueta:"Protocolo All-on-4, revisão", titulo:"The all-on-four treatment concept: systematic review",
+   meta:"Soto-Penaloza D, Zaragozí-Alonso R, Penarrocha-Diago M, Penarrocha-Diago M. Journal of Clinical and Experimental Dentistry, 2017. PMID 28298995. DOI 10.4317/jced.53613",
+   resumo:"Revisão sistemática de indicações, procedimento cirúrgico, protocolo protético e complicações do conceito All-on-4 após pelo menos três anos em função. Texto completo gratuito no PubMed Central.",
+   link:"https://pmc.ncbi.nlm.nih.gov/articles/PMC5347302/", linkTexto:"Abrir texto completo gratuito"},
+  {etiqueta:"Prótese sobre implante", titulo:"Platform switching for marginal bone preservation around dental implants: a systematic review and meta-analysis",
+   meta:"Atieh MA, Ibrahim HM, Atieh AH. Journal of Periodontology, 2010. PMID 20575657. DOI 10.1902/jop.2010.100232",
+   resumo:"Revisão sistemática e metanálise mostrando menor perda óssea marginal com platform switching, sem diferença clara de falha de implante. Ajuda a separar benefício de nível ósseo de promessa de sobrevivência.",
+   link:"https://pubmed.ncbi.nlm.nih.gov/20575657/", linkTexto:"Abrir no PubMed"},
+  {etiqueta:"Mucosite e peri-implantite", titulo:"Peri-implant diseases and conditions: consensus report of workgroup 4 of the 2017 World Workshop",
+   meta:"Berglundh T e colaboradores. Journal of Clinical Periodontology, 2018. PMID 29926491. DOI 10.1111/jcpe.12957",
+   resumo:"Consenso internacional que define saúde peri-implantar, mucosite e peri-implantite. É a referência para diagnóstico com sangramento, supuração, sondagem, recessão e perda óssea radiográfica.",
+   link:"https://pubmed.ncbi.nlm.nih.gov/29926491/", linkTexto:"Abrir no PubMed"},
+  {etiqueta:"Mucosa queratinizada", titulo:"The role of keratinized mucosa width as a risk factor for peri-implant disease: a systematic review, meta-analysis, and trial sequential analysis",
+   meta:"Ravidà A e colaboradores. Clinical Implant Dentistry and Related Research, 2022. PMID 35298862. DOI 10.1111/cid.13080",
+   resumo:"Revisão sobre largura de mucosa queratinizada menor ou maior que dois milímetros e doença peri-implantar. O impacto como fator de risco foi considerado baixo na evidência disponível, com melhor índice de placa quando há faixa adequada. Texto completo gratuito.",
+   link:"https://pmc.ncbi.nlm.nih.gov/articles/PMC9311272/", linkTexto:"Abrir texto completo gratuito"},
+  {etiqueta:"Levantamento de seio maxilar", titulo:"A systematic review of the success of sinus floor elevation and survival of implants inserted in combination with sinus floor elevation",
+   meta:"Pjetursson BE, Tan WC, Zwahlen M, Lang NP. Journal of Clinical Periodontology, 2008. PMID 18724852. DOI 10.1111/j.1600-051X.2008.01272.x",
+   resumo:"Revisão sistemática clássica de elevação de assoalho de seio e sobrevivência de implantes associados. Mostra previsibilidade do método e melhores resultados com superfície rugosa e cobertura de membrana na janela lateral.",
+   link:"https://pubmed.ncbi.nlm.nih.gov/18724852/", linkTexto:"Abrir no PubMed"},
+  {etiqueta:"Enxerto e regeneração óssea guiada", titulo:"Guided Bone Regeneration with Collagen Membranes and Particulate Graft Materials: A Systematic Review and Meta-Analysis",
+   meta:"Wessing B, Lettner S, Zechner W. International Journal of Oral and Maxillofacial Implants, 2018. PMID 28938035. DOI 10.11607/jomi.5461",
+   resumo:"Metanálise de regeneração óssea guiada com membrana de colágeno e enxerto particulado. Conclui eficácia para aumento lateral de rebordo e alerta para maior exposição de membranas com reticulação.",
+   link:"https://pubmed.ncbi.nlm.nih.gov/28938035/", linkTexto:"Abrir no PubMed"},
+  {etiqueta:"Farmacologia", titulo:"Antibiotic prophylaxis at dental implant placement: Which is the best protocol? A systematic review and network meta-analysis",
+   meta:"Romandini M e colaboradores. Journal of Clinical Periodontology, 2019. PMID 30729548. DOI 10.1111/jcpe.13080",
+   resumo:"Revisão de ensaios randomizados sobre profilaxia antibiótica na instalação de implantes. A evidência protege contra falha precoce, mas não fecha dose ideal e não justifica curso pós-operatório de rotina. Conduta segue protocolo e avaliação individual.",
+   link:"https://pubmed.ncbi.nlm.nih.gov/30729548/", linkTexto:"Abrir no PubMed"},
+  {etiqueta:"Farmacologia e risco sistêmico", titulo:"Bisphosphonates and Dental Implants: A Systematic Review and Meta-Analysis",
+   meta:"Sulaiman N, Fadhul F, Chrcanovic BR. Materials, 2023. PMID 37763356. DOI 10.3390/ma16186078",
+   resumo:"Revisão sistemática e metanálise do efeito de bisfosfonatos sobre falha de implante e perda óssea marginal. Reforça avaliação individual de risco, via e tempo de uso, sem suspensão por conta própria.",
+   link:"https://pubmed.ncbi.nlm.nih.gov/37763356/", linkTexto:"Abrir no PubMed"},
+  {etiqueta:"Risco sistêmico", titulo:"Diabetes Mellitus and Dental Implants: A Systematic Review and Meta-Analysis",
+   meta:"Al Ansari Y, Shahwan H, Chrcanovic BR. Materials, 2022. PMID 35591561. DOI 10.3390/ma15093227",
+   resumo:"Revisão sistemática e metanálise com maior risco de falha e maior perda óssea marginal em pacientes diabéticos. Serve para discutir controle glicêmico, acompanhamento e expectativa realista no planejamento.",
+   link:"https://pubmed.ncbi.nlm.nih.gov/35591561/", linkTexto:"Abrir no PubMed"},
+  {etiqueta:"Laserterapia", titulo:"Lack of clinical evidence on low-level laser therapy (LLLT) on dental titanium implant: a systematic review",
+   meta:"Prados-Frutos JC, Rodríguez-Molinero J, Prados-Privado M, Torres JH, Rojo R. Lasers in Medical Science, 2016. PMID 26754180. DOI 10.1007/s10103-015-1860-0",
+   resumo:"Revisão sistemática que encontrou evidência clínica limitada para laser de baixa potência acelerar osseointegração de implante de titânio, com muitos estudos em animais. Boa leitura para manter laser como coadjuvante, sem promessa.",
+   link:"https://pubmed.ncbi.nlm.nih.gov/26754180/", linkTexto:"Abrir no PubMed"}
 ];
 
 /* ======== Lógica da página, em geral não precisa editar ======== */
@@ -418,20 +515,25 @@ function atualizarProgresso(){
   $("#check-progresso").textContent = n + " de " + totalItens() + " itens marcados nesta revisão de estudo.";
 }
 
-function renderArtigos(){
-  $("#artigos-lista").innerHTML = ARTIGOS.map(a => `
+function artigoHTML(a){
+  return `
     <article class="artigo">
       <span class="meta">${a.etiqueta}</span>
       <h3>${a.titulo}</h3>
       <p class="meta">${a.meta}</p>
       <p>${a.resumo}</p>
       <p>${a.link ? `<a href="${a.link}" target="_blank" rel="noopener">${a.linkTexto}</a>` : a.linkTexto}</p>
-    </article>`).join("");
+    </article>`;
+}
+function renderArtigos(){
+  const filtro = (a) => combina(a.etiqueta + " " + a.titulo + " " + a.meta + " " + a.resumo);
+  $("#curador-lista").innerHTML = ARTIGOS_CURADOR.filter(filtro).map(artigoHTML).join("");
+  $("#artigos-lista").innerHTML = ARTIGOS.filter(filtro).map(artigoHTML).join("");
 }
 
 function aplicarBusca(){
   buscaAtual = $("#busca").value.trim();
-  renderCards(); renderGlossario(); renderChecklist();
+  renderCards(); renderGlossario(); renderChecklist(); renderArtigos();
   $("#busca-status").textContent = buscaAtual
     ? "Filtrando trilhas, glossário e checklist por: " + buscaAtual
     : "A busca filtra trilhas, glossário e checklist nesta página, sem sair do portal.";
