@@ -174,6 +174,18 @@ footer a{color:#9fd3d9}
     <div id="curador-lista"></div>
     <h3>Leituras clássicas e revisões recomendadas</h3>
     <div id="artigos-lista"></div>
+    <h3>Resumos All-on-4 e protocolo</h3>
+    <p class="section-sub">Resumos de estudo em palavras próprias, a partir da biblioteca de artigos All-on-4 do professor. O link abre a página pública do DOI ou do PubMed quando conferido. O PDF interno não é publicado aqui.</p>
+    <div id="allon4-lista"></div>
+  </section>
+
+  <section id="monografias" aria-labelledby="monografias-titulo">
+    <h2 id="monografias-titulo">Monografias e trabalhos dos alunos</h2>
+    <p class="section-sub">Espaço para monografias e trabalhos de conclusão produzidos pelos alunos sob orientação. Novo trabalho entra somente com autorização do aluno, curadoria do professor e sem dado de paciente identificável. Título e autoria só são listados quando comprovados no arquivo ou em fonte pública, e o texto completo só é ligado quando houver autorização e endereço conferido.</p>
+    <div id="monografias-lista"></div>
+    <div class="acoes">
+      <a class="btn btn-primary" href="https://wa.me/5596981463313?text=Ol%C3%A1%2C%20professor%20La%C3%A9rcio.%20Quero%20autorizar%20a%20inclus%C3%A3o%20da%20minha%20monografia%20no%20Portal%20Acad%C3%AAmico%20de%20Implantodontia.%0A%0ANome%3A%0AT%C3%ADtulo%3A%0AAno%3A%0ATurma%20ou%20institui%C3%A7%C3%A3o%3A%0ALink%20p%C3%BAblico%2C%20se%20houver%3A" target="_blank" rel="noopener">Autorizar inclusão pelo WhatsApp</a>
+    </div>
   </section>
 
   <section id="colaboracao" aria-labelledby="colaboracao-titulo">
@@ -452,6 +464,61 @@ const ARTIGOS = [
    link:"https://pubmed.ncbi.nlm.nih.gov/26754180/", linkTexto:"Abrir no PubMed"}
 ];
 
+
+/* Resumos All-on-4 e protocolo, biblioteca do professor, 27/12/2026.
+   Resumo em palavras próprias. Link somente DOI ou PubMed conferido. */
+const RESUMOS_ALLON4 = [
+ {etiqueta:"All-on-4, revisão sistemática", titulo:"The All-on-Four Treatment Concept: A Systematic Review",
+  meta:"Patzelt SBM, Bahat O, Reynolds MA, Strub JR. Clinical Implant Dentistry and Related Research, 2014. PMID 23560986. DOI 10.1111/cid.12068",
+  resumo:"Pergunta: qual é a sobrevida de implantes e próteses e a perda óssea no conceito All-on-4. Desenho: revisão sistemática, 13 estudos, 4.804 implantes. Achado: aos 36 meses, sobrevida média de 99,0% dos implantes e 99,9% das próteses, perda óssea média de 1,3 mm, sem diferença significativa entre maxila e mandíbula nem entre implante axial e inclinado, e fratura da prótese provisória toda em acrílico como complicação protética principal. Aplicação: base para discutir previsibilidade de curto prazo e cuidado com o provisório. Limitação: evidência de qualidade limitada e poucos dados além de 5 anos na época da revisão.",
+  link:"https://pubmed.ncbi.nlm.nih.gov/23560986/", linkTexto:"Abrir no PubMed"},
+ {etiqueta:"All-on-4, mandíbula, longo prazo", titulo:"All-on-4 Treatment Concept for the Rehabilitation of the Completely Edentulous Mandible: A 7-Year Clinical and 5-Year Radiographic Retrospective Case Series",
+  meta:"Maló P e colaboradores. Clinical Implant Dentistry and Related Research. DOI 10.1111/cid.12282",
+  resumo:"Pergunta: como o All-on-4 mandibular se comporta em 7 anos e quais fatores se associam à falha. Desenho: série retrospectiva, 324 pacientes e 1.296 implantes com carga imediata. Achado: sobrevida protética de 99,7%, sobrevida cumulativa estimada dos implantes de 95,4% em 7 anos, nível ósseo marginal médio de 1,81 mm em 5 anos, com tabagismo e curva de aprendizado associados à falha. Aplicação: seleção do paciente, controle do tabagismo e experiência da equipe entram no prognóstico. Limitação: retrospectivo, centro único, perda de acompanhamento e apoio da indústria declarado.",
+  link:"https://doi.org/10.1111/cid.12282", linkTexto:"Abrir pelo DOI"},
+ {etiqueta:"All-on-4, maxila", titulo:"All-on-4 Immediate-Function Concept for Completely Edentulous Maxillae: Medium and Long-Term Outcomes",
+  meta:"Maló P, de Araújo Nobre M, Lopes A, Francischone C, Rigolizzo M. Clinical Implant Dentistry and Related Research. DOI 10.1111/j.1708-8208.2011.00395.x",
+  resumo:"Pergunta: a função imediata com quatro implantes funciona também na maxila edêntula. Desenho: estudo clínico retrospectivo de médio e longo prazo, 242 pacientes e 968 implantes. Achado: o protocolo maxilar mostrou resultados clínicos favoráveis em 3 e 5 anos no grupo estudado. Aplicação: maxila exige atenção redobrada a qualidade óssea, estabilidade primária e desenho protético. Limitação: sem grupo controle, centro experiente e resultados que não se transferem automaticamente para qualquer caso.",
+  link:"https://doi.org/10.1111/j.1708-8208.2011.00395.x", linkTexto:"Abrir pelo DOI"},
+ {etiqueta:"Implantes inclinados, metanálise", titulo:"Marginal Bone Loss Around Tilted Implants in Comparison to Straight Implants: A Meta-Analysis",
+  meta:"Monje A, Chan HL, Suarez F, Galindo-Moreno P, Wang HL. International Journal of Oral and Maxillofacial Implants. Material de estudo interno, sem link público registrado nesta curadoria",
+  resumo:"Pergunta: implante inclinado perde mais osso marginal que implante reto. Desenho: revisão sistemática com metanálise comparando implantes inclinados e retos e complicações biomecânicas. Achado: a inclinação, por si só, não deve ser tratada como condenação óssea automática quando o planejamento e a prótese são adequados. Aplicação: discuta angulação junto com cantilever, emergência protética, higiene e manutenção. Limitação: heterogeneidade entre estudos e seguimentos diferentes.",
+  link:"", linkTexto:"Material de estudo interno, peça orientação ao professor"},
+ {etiqueta:"Implantes inclinados, revisão", titulo:"Tilted Implants in the Immediate Loading Rehabilitation of the Edentulous Maxilla and Mandible: A Systematic Review",
+  meta:"Menini M e colaboradores. Journal of Dental Research, 2012. DOI 10.1177/0022034512455802",
+  resumo:"Pergunta: implantes inclinados em carga imediata têm desempenho comparável aos axiais. Desenho: revisão sistemática de reabilitações de arcada completa. Achado: a literatura reunida sustentou o uso de implantes inclinados para aproveitar osso disponível e reduzir cantilever em casos selecionados. Aplicação: inclinação é ferramenta de planejamento, não atalho para ignorar anatomia. Limitação: estudos primários em grande parte observacionais.",
+  link:"https://doi.org/10.1177/0022034512455802", linkTexto:"Abrir pelo DOI"},
+ {etiqueta:"All-on-4, higiene e manutenção", titulo:"Plaque Accumulation Beneath Maxillary All-on-4 Implant-Supported Prostheses",
+  meta:"Abi Nader S e colaboradores. Clinical Implant Dentistry and Related Research. DOI 10.1111/cid.12199",
+  resumo:"Pergunta: onde a placa se acumula sob prótese protocolo superior e o que isso exige do desenho. Desenho: estudo clínico de acúmulo de placa sob próteses All-on-4 maxilares. Achado: o espaço sob a prótese e o contorno influenciam retenção de placa e dificuldade de limpeza. Aplicação: desenhe perfil de emergência e face inferior pensando em acesso de escova interdental, fio e manutenção profissional desde o planejamento. Limitação: achado de higiene não prova sozinho desfecho de peri-implantite.",
+  link:"https://doi.org/10.1111/cid.12199", linkTexto:"Abrir pelo DOI"},
+ {etiqueta:"All-on-4, custo e paciente", titulo:"Patient-Related and Financial Outcomes Analysis of Conventional Full-Arch Rehabilitation Versus the All-on-4 Concept: A Cohort Study",
+  meta:"Babbush CA, Kanawati A, Kotsakis GA. Implant Dentistry. DOI 10.1097/ID.0000000000000034",
+  resumo:"Pergunta: como desfechos do paciente e custo se comparam entre reabilitação convencional de arcada completa e All-on-4. Desenho: estudo de coorte comparativo. Achado: o conceito com menos implantes e menos enxerto pode reduzir etapas e custo no contexto estudado, com desfechos relatados pelo paciente favoráveis. Aplicação: conversa de valor deve incluir manutenção, complicações e alternativa real, sem promessa comercial. Limitação: custo é dependente de país, clínica e época, e coorte não é ensaio randomizado.",
+  link:"https://doi.org/10.1097/ID.0000000000000034", linkTexto:"Abrir pelo DOI"},
+ {etiqueta:"Arcada completa, manutenção protética", titulo:"Prospective 10-Year Cohort Study Based on a Randomized Controlled Trial on Implant-Supported Full-Arch Maxillary Prostheses, Part II: Prosthetic Outcomes and Maintenance",
+  meta:"Fischer K, Stenberg T. Clinical Implant Dentistry and Related Research. DOI 10.1111/j.1708-8208.2011.00383.x",
+  resumo:"Pergunta: o que acontece com a prótese de arcada completa superior em 10 anos. Desenho: coorte prospectiva ligada a ensaio randomizado, foco em desfecho protético e manutenção. Achado: fratura e desgaste de material resinoso foram riscos previsíveis, com remoções e reinserções ao longo do tempo. Aplicação: protocolo não termina na entrega, orçamento e consentimento precisam incluir manutenção e troca de componentes. Limitação: material e desenho da época, nem todo resultado vale para cerâmica atual.",
+  link:"https://doi.org/10.1111/j.1708-8208.2011.00383.x", linkTexto:"Abrir pelo DOI"},
+ {etiqueta:"All-on-4, implantes curtos e pouco osso", titulo:"Immediate Loading Short Implants Inserted on Low Bone Quantity for the Rehabilitation of the Edentulous Maxilla Using an All-on-4 Design",
+  meta:"Maló P e colaboradores. Journal of Oral Rehabilitation, 2015. DOI 10.1111/joor.12291",
+  resumo:"Pergunta: implantes curtos em pouca quantidade óssea maxilar, em desenho All-on-4 e carga imediata, são viáveis. Desenho: estudo clínico de reabilitação maxilar edêntula com baixa quantidade óssea. Achado: a estratégia foi viável no grupo selecionado e acompanhado. Aplicação: pouco osso pede tomografia, estabilidade primária e plano B, não insistência cega. Limitação: seleção rigorosa e experiência do centro limitam generalização.",
+  link:"https://doi.org/10.1111/joor.12291", linkTexto:"Abrir pelo DOI"},
+ {etiqueta:"All-on-4, uma arcada ou duas", titulo:"Double Full-Arch Versus Single Full-Arch, Four Implant-Supported Rehabilitations: A Retrospective, 5-Year Cohort Study",
+  meta:"Maló P, de Araújo Nobre M, Lopes A, Rodrigues R. Journal of Prosthodontics. DOI 10.1111/jopr.12228",
+  resumo:"Pergunta: reabilitar as duas arcadas com quatro implantes muda o prognóstico em relação a uma arcada só. Desenho: coorte retrospectiva de 5 anos comparando arcada dupla e simples. Achado: a comparação ajuda a discutir carga oclusal, dentição antagonista e manutenção quando as duas arcadas são protocolos. Aplicação: planeje as duas arcadas como sistema, com oclusão e parafunção no centro. Limitação: retrospectivo e possível diferença inicial entre grupos.",
+  link:"https://doi.org/10.1111/jopr.12228", linkTexto:"Abrir pelo DOI"}
+];
+
+/* Monografias dos alunos. Só entra título e autoria comprovados.
+   Texto completo somente com autorização do aluno e link conferido. */
+const MONOGRAFIAS = [
+ {etiqueta:"Monografia de aluno, aguardando autorização para disponibilizar o texto", titulo:"Reabilitação oral pela técnica All-on-Four",
+  meta:"Franklyn Brasil Pimentel. Trabalho de Conclusão de Curso de Especialização em Implantodontia, Faculdade Atitude de Educação Continuada, FAEC, São José do Rio Preto, SP, 2025. Orientação do Prof. Laércio Pereira de Lima, conforme capa do arquivo interno.",
+  resumo:"Trabalho localizado no acervo interno do professor e listado aqui somente como registro acadêmico. O arquivo não é publicado neste portal sem autorização expressa do aluno e conferência final do título, da versão e da ausência de dado de paciente identificável.",
+  link:"", linkTexto:"Texto ainda não disponibilizado publicamente"}
+];
+
 /* ======== Lógica da página, em geral não precisa editar ======== */
 const $ = (s) => document.querySelector(s);
 const normalizar = (t) => (t || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
@@ -529,6 +596,8 @@ function renderArtigos(){
   const filtro = (a) => combina(a.etiqueta + " " + a.titulo + " " + a.meta + " " + a.resumo);
   $("#curador-lista").innerHTML = ARTIGOS_CURADOR.filter(filtro).map(artigoHTML).join("");
   $("#artigos-lista").innerHTML = ARTIGOS.filter(filtro).map(artigoHTML).join("");
+  $("#allon4-lista").innerHTML = RESUMOS_ALLON4.filter(filtro).map(artigoHTML).join("");
+  $("#monografias-lista").innerHTML = MONOGRAFIAS.filter(filtro).map(artigoHTML).join("");
 }
 
 function aplicarBusca(){
