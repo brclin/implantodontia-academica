@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Implantodontia Baseada em Evidências | Portal Acadêmico Br Clin</title>
+<meta name="description" content="Portal acadêmico de Implantodontia em Macapá: resumos clínicos, protocolos de estudo, glossário, checklist pré-operatório e revisões rápidas para alunos de Odontologia e pós-graduandos.">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Implantodontia Baseada em Evidências, Portal Acadêmico">
+<meta property="og:description" content="Resumos clínicos, protocolos de estudo e revisões rápidas para alunos de Implantodontia, com curadoria do Prof. Dr. Laércio Lima, Br Clin Escola de Implantes, Macapá.">
+<meta property="og:locale" content="pt_BR">
+<meta name="theme-color" content="#0F2942">
+<style>
+:root{
+  --navy:#0F2942; --navy2:#163a5c; --petrol:#0e7c86; --petrol-soft:#e6f3f4;
+  --bg:#faf8f4; --paper:#ffffff; --ink:#22303c; --slate:#5b6b78; --line:#e3ded3;
+  --gold:#c8a24a; --radius:16px; --shadow:0 10px 30px rgba(15,41,66,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Georgia,"Times New Roman",serif;background:var(--bg);color:var(--ink);line-height:1.65}
+h1,h2,h3,.sans{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+a{color:var(--petrol)}
+:focus-visible{outline:3px solid var(--petrol);outline-offset:2px;border-radius:6px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.topbar{background:var(--navy);color:#dbe7f1;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;font-size:.85rem}
+.topbar .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:10px;padding-bottom:10px}
+.topbar a{color:#fff;text-decoration:none;font-weight:600}
+header.hero{background:linear-gradient(160deg,var(--navy) 0%,var(--navy2) 62%,#1b4a63 100%);color:#fff;padding:56px 0 44px}
+.eyebrow{letter-spacing:.14em;text-transform:uppercase;font-size:.75rem;color:#9fd3d9;font-family:-apple-system,sans-serif;font-weight:700}
+.hero h1{font-size:clamp(2rem,6vw,3.4rem);line-height:1.12;margin:.35em 0 .3em;max-width:15ch}
+.hero p.lead{font-size:clamp(1.02rem,2.6vw,1.22rem);color:#dbe7f1;max-width:62ch;margin:0 0 22px}
+.curadoria{display:flex;gap:16px;align-items:center;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:var(--radius);padding:16px;max-width:720px}
+.curadoria img{width:76px;height:76px;object-fit:cover;border-radius:50%;border:3px solid rgba(255,255,255,.65);flex:0 0 auto}
+.curadoria strong{display:block;font-family:-apple-system,sans-serif}
+.curadoria span{color:#cfe0ee;font-size:.94rem}
+.searchbox{margin-top:26px;background:#fff;border-radius:999px;display:flex;align-items:center;gap:10px;padding:8px 8px 8px 20px;box-shadow:var(--shadow);max-width:720px}
+.searchbox input{flex:1;border:0;font-size:1rem;padding:10px 0;font-family:-apple-system,sans-serif;color:var(--ink);background:transparent;min-width:0}
+.searchbox input:focus{outline:none}
+.searchbox button{background:var(--petrol);color:#fff;border:0;border-radius:999px;padding:12px 20px;font-weight:700;cursor:pointer;font-family:-apple-system,sans-serif}
+.search-hint{color:#bcd2e4;font-size:.88rem;margin-top:10px;font-family:-apple-system,sans-serif}
+nav.atalhos{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+nav.atalhos .wrap{display:flex;gap:6px;overflow-x:auto;padding-top:10px;padding-bottom:10px}
+nav.atalhos a{white-space:nowrap;text-decoration:none;color:var(--navy);font-family:-apple-system,sans-serif;font-weight:600;font-size:.92rem;padding:8px 14px;border-radius:999px;background:var(--petrol-soft)}
+section{padding:52px 0 8px}
+section h2{font-size:clamp(1.5rem,4vw,2.1rem);color:var(--navy);margin:0 0 6px;line-height:1.2}
+.section-sub{color:var(--slate);max-width:70ch;margin:0 0 24px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.tab{border:1.5px solid var(--navy);background:#fff;color:var(--navy);border-radius:999px;padding:10px 16px;font-weight:700;cursor:pointer;font-family:-apple-system,sans-serif;font-size:.92rem}
+.tab[aria-selected="true"]{background:var(--navy);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow)}
+.card .modulo{font-family:-apple-system,sans-serif;font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;color:var(--petrol);font-weight:800}
+.card h3{margin:.4em 0 .5em;color:var(--navy);font-size:1.18rem;line-height:1.3}
+.card p{margin:.45em 0;font-size:.98rem}
+.card .rotulo{font-family:-apple-system,sans-serif;font-weight:800;color:var(--navy);font-size:.82rem;text-transform:uppercase;letter-spacing:.06em}
+.card .ref{margin-top:14px;border-top:1px dashed var(--line);padding-top:12px;font-size:.9rem;color:var(--slate)}
+.vazio{display:none;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);padding:26px;text-align:center;color:var(--slate)}
+.glossario{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px}
+.termo{background:#fff;border:1px solid var(--line);border-left:5px solid var(--petrol);border-radius:12px;padding:16px 18px}
+.termo h3{margin:0 0 4px;color:var(--navy);font-size:1.02rem}
+.termo p{margin:0;font-size:.95rem;color:#3c4c59}
+.check-wrap{background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:24px}
+.check-grupo{margin-bottom:20px}
+.check-grupo h3{color:var(--navy);margin:0 0 10px;font-size:1.05rem}
+.check-item{display:flex;gap:12px;align-items:flex-start;padding:10px 12px;border-radius:10px;background:var(--bg);margin-bottom:8px;cursor:pointer}
+.check-item input{width:22px;height:22px;accent-color:var(--petrol);flex:0 0 auto;margin-top:2px}
+.check-item small{display:block;color:var(--slate)}
+.acoes{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.btn{border:0;border-radius:999px;padding:13px 22px;font-weight:800;cursor:pointer;font-family:-apple-system,sans-serif;font-size:.96rem;text-decoration:none;display:inline-block}
+.btn-primary{background:var(--petrol);color:#fff}
+.btn-ghost{background:#fff;color:var(--navy);border:1.5px solid var(--navy)}
+.progresso{font-family:-apple-system,sans-serif;color:var(--slate);font-weight:700;margin-top:14px}
+.aviso{background:#fff8e8;border:1px solid #ecd9a8;border-radius:12px;padding:16px 18px;font-size:.95rem;margin-top:18px}
+.artigo{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px;margin-bottom:14px}
+.artigo h3{margin:0 0 4px;color:var(--navy)}
+.artigo .meta{font-family:-apple-system,sans-serif;font-size:.85rem;color:var(--petrol);font-weight:700}
+.artigo p{margin:.4em 0}
+footer{background:var(--navy);color:#cfe0ee;margin-top:64px;padding:44px 0 34px}
+footer h2{color:#fff;font-size:1.4rem;margin:0 0 8px}
+footer a{color:#9fd3d9}
+.footer-links{display:flex;gap:12px;flex-wrap:wrap;margin:20px 0}
+.footer-links a{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);color:#fff;text-decoration:none;padding:11px 18px;border-radius:999px;font-family:-apple-system,sans-serif;font-weight:700;font-size:.92rem}
+.assinatura{border-top:1px solid rgba(255,255,255,.2);padding-top:18px;font-size:.94rem}
+.oculto{display:none !important}
+@media (max-width:640px){
+  header.hero{padding:40px 0 34px}
+  .curadoria{align-items:flex-start}
+  .curadoria img{width:60px;height:60px}
+  .searchbox{border-radius:20px;flex-wrap:wrap;padding:12px}
+  .searchbox button{width:100%}
+  section{padding-top:40px}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>Br Clin Escola de Implantes, Macapá, AP</span>
+    <a href="https://brclinmacapa.com.br">brclinmacapa.com.br</a>
+  </div>
+</div>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Portal Acadêmico de Implantodontia</p>
+    <h1>Implantodontia Baseada em Evidências</h1>
+    <p class="lead">Resumos clínicos, protocolos de estudo e revisões rápidas para alunos de Implantodontia. Conteúdo organizado por módulos, com glossário pesquisável e checklist de estudo para revisar antes da clínica e da cirurgia.</p>
+    <div class="curadoria">
+      <img src="data:image/jpeg;base64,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" alt="Prof. Dr. Laércio Lima em atividade acadêmica">
+      <div>
+        <strong>Curadoria: Prof. Dr. Laércio Lima</strong>
+        <span>Especialista em Cirurgia e Traumatologia Bucomaxilofacial, Implantodontia e DTM pelo MEC. Diretor clínico e professor na Br Clin Escola de Implantes, Macapá, AP.</span>
+      </div>
+    </div>
+    <form class="searchbox" id="busca-form" role="search">
+      <label class="oculto" for="busca">Buscar tópicos, termos e itens do checklist</label>
+      <input id="busca" type="search" placeholder="Busque por torque, peri-implantite, enxerto, carga imediata..." autocomplete="off">
+      <button type="submit">Buscar</button>
+    </form>
+    <p class="search-hint" id="busca-status">A busca filtra trilhas, glossário e checklist nesta página, sem sair do portal.</p>
+  </div>
+</header>
+
+<nav class="atalhos" aria-label="Seções do portal">
+  <div class="wrap">
+    <a href="#trilhas">Trilhas de estudo</a>
+    <a href="#glossario">Glossário</a>
+    <a href="#checklist">Checklist pré-operatório</a>
+    <a href="#referencias">Referências</a>
+    <a href="#contato">Contato acadêmico</a>
+  </div>
+</nav>
+
+<main class="wrap">
+
+  <section id="trilhas" aria-labelledby="trilhas-titulo">
+    <h2 id="trilhas-titulo">Trilhas de estudo por módulo</h2>
+    <p class="section-sub">Cada card resume o conceito-chave e o ponto crítico na prática. O espaço de referência fica pronto para o professor colar o artigo, o DOI ou o link do PubMed da leitura oficial da turma.</p>
+    <div class="tabs" id="tabs" role="tablist" aria-label="Filtrar por módulo"></div>
+    <div class="grid" id="cards"></div>
+    <p class="vazio" id="cards-vazio">Nenhum card encontrado para esta busca. Limpe a busca para ver todas as trilhas.</p>
+  </section>
+
+  <section id="glossario" aria-labelledby="glossario-titulo">
+    <h2 id="glossario-titulo">Glossário rápido de Implantodontia</h2>
+    <p class="section-sub">Termos essenciais com definição concisa para revisão rápida. Use a busca no topo da página para filtrar os termos.</p>
+    <div class="glossario" id="glossario-lista"></div>
+    <p class="vazio" id="glossario-vazio">Nenhum termo encontrado para esta busca.</p>
+  </section>
+
+  <section id="checklist" aria-labelledby="checklist-titulo">
+    <h2 id="checklist-titulo">Checklist pré-operatório de estudo</h2>
+    <p class="section-sub">Marque os itens enquanto revisa o caso, copie o resumo para o seu caderno de estudo e limpe para o próximo paciente. É uma ferramenta de aprendizagem, não substitui o prontuário nem o protocolo da instituição.</p>
+    <div class="check-wrap">
+      <div id="checklist-lista"></div>
+      <p class="progresso" id="check-progresso" aria-live="polite"></p>
+      <div class="acoes">
+        <button class="btn btn-primary" type="button" id="btn-copiar">Copiar resumo</button>
+        <button class="btn btn-ghost" type="button" id="btn-limpar">Limpar marcações</button>
+      </div>
+      <p class="progresso" id="copia-status" aria-live="polite"></p>
+      <div class="aviso"><strong>Medicamentos de alerta:</strong> bisfosfonatos, anticoagulantes, antiagregantes e imunossupressores exigem avaliação individual e contato com o médico assistente quando indicado. Nunca oriente suspensão por conta própria e nunca copie conduta de outro caso.</div>
+    </div>
+  </section>
+
+  <section id="referencias" aria-labelledby="referencias-titulo">
+    <h2 id="referencias-titulo">Referências e leituras recomendadas</h2>
+    <p class="section-sub">Bloco editável pelo professor no código da página, no array ARTIGOS. Os itens abaixo são exemplos marcados para preenchimento, sem artigo ou DOI inventado.</p>
+    <div id="artigos-lista"></div>
+  </section>
+
+</main>
+
+<footer id="contato">
+  <div class="wrap">
+    <h2>Portal Acadêmico de Implantodontia</h2>
+    <p>Material de apoio ao estudo de acadêmicos de Odontologia, alunos de aperfeiçoamento e pós-graduandos em Implantodontia.</p>
+    <div class="footer-links">
+      <a href="https://drlaerciolima.github.io">Hub pessoal do Prof. Dr. Laércio Lima</a>
+      <a href="https://brclinmacapa.com.br">Br Clin Escola de Implantes</a>
+      <a href="https://wa.me/5596981463313?text=Ol%C3%A1%21%20Tenho%20uma%20d%C3%BAvida%20acad%C3%AAmica%20sobre%20as%20turmas%20de%20Implantodontia%20da%20Br%20Clin.">Contato acadêmico no WhatsApp</a>
+    </div>
+    <p class="assinatura"><strong>Prof. Dr. Laércio Lima</strong>, especialista em Cirurgia e Traumatologia Bucomaxilofacial, Implantodontia e DTM pelo MEC, diretor clínico e professor na Br Clin Escola de Implantes, Macapá, AP.<br>
+    Aviso: conteúdo de caráter educativo e complementar. Não substitui planejamento individualizado, literatura oficial, protocolo da instituição nem supervisão presencial do professor responsável pelo caso.</p>
+  </div>
+</footer>
+
+<script>
+/* ============================================================
+   DADOS DO PORTAL, edite aqui para atualizar o conteúdo.
+   Para adicionar card, termo, item de checklist ou artigo,
+   copie um bloco existente, cole no array e troque os textos.
+   Não invente referência: cole somente artigo, DOI ou PubMed
+   conferidos pelo professor.
+   ============================================================ */
+
+const MODULOS = [
+  "Todos",
+  "Biologia Óssea e Osseointegração",
+  "Diagnóstico, Planejamento e Tomografia",
+  "Técnica Cirúrgica",
+  "Prótese sobre Implante",
+  "Complicações e Peri-implantite",
+  "Farmacologia, Biossegurança e Sedação e Laserterapia"
+];
+
+const CARDS = [
+  {modulo:"Biologia Óssea e Osseointegração", titulo:"Osseointegração: o que realmente fixa o implante",
+   conceito:"Contato direto entre osso vivo e superfície do implante, sem tecido fibroso interposto, construído durante a cicatrização.",
+   pratica:"Estabilidade primária segura o implante no início. A estabilidade biológica vem depois, com a formação óssea. Confundir as duas fases leva a carga precoce indevida.",
+   referencia:"Espaço para referência do professor: cole aqui o artigo, DOI ou link do PubMed."},
+  {modulo:"Biologia Óssea e Osseointegração", titulo:"Qualidade e quantidade óssea no planejamento",
+   conceito:"Densidade, altura e espessura do rebordo determinam desenho do implante, protocolo de perfuração e necessidade de enxerto.",
+   pratica:"Osso muito denso pede cuidado com aquecimento na perfuração. Osso pouco denso pede desenho e subpreparo pensados para estabilidade, sempre com irrigação e controle de velocidade.",
+   referencia:"Espaço para referência do professor: cole aqui o artigo, DOI ou link do PubMed."},
+  {modulo:"Biologia Óssea e Osseointegração", titulo:"Mucosa queratinizada e selamento peri-implantar",
+   conceito:"Faixa de mucosa queratinizada ao redor do implante ajuda no selamento, na higiene e na estabilidade dos tecidos moles.",
+   pratica:"Avalie fenótipo tecidual antes da cirurgia. Tecido fino e sem queratinização pede planejamento de manejo de tecidos moles, não improviso no pós-operatório.",
+   referencia:"Espaço para referência do professor: cole aqui o artigo, DOI ou link do PubMed."},
+
+  {modulo:"Diagnóstico, Planejamento e Tomografia", titulo:"Planejamento reverso: comece pela prótese",
+   conceito:"A posição do implante nasce da posição planejada do dente na prótese, e não apenas de onde há osso disponível.",
+   pratica:"Guia cirúrgico, enceramento e análise do espaço protético vêm antes da escolha do implante. Implante bem fixado no lugar errado é problema protético permanente.",
+   referencia:"Espaço para referência do professor: cole aqui o artigo, DOI ou link do PubMed."},
+  {modulo:"Diagnóstico, Planejamento e Tomografia", titulo:"Tomografia computadorizada de feixe cônico",
+   conceito:"Imagem tridimensional para medir altura, espessura, densidade aparente e relação com estruturas nobres como canal mandibular e seio maxilar.",
+   pratica:"Tomografia não substitui exame clínico. Confira cortes nos três planos, calibre a leitura com o exame físico e registre as medidas no planejamento do caso.",
+   referencia:"Espaço para referência do professor: cole aqui o artigo, DOI ou link do PubMed."},
+  {modulo:"Diagnóstico, Planejamento e Tomografia", titulo:"Anamnese sistêmica que muda a conduta",
+   conceito:"Diabetes, tabagismo, doenças ósseas, imunossupressão e medicamentos de alerta influenciam indicação, tempo cirúrgico e acompanhamento.",
+   pratica:"Pergunte nome, dose e tempo de uso de cada medicamento. Diante de bisfosfonato ou anticoagulante, avalie o caso e envolva o médico assistente quando indicado.",
+   referencia:"Espaço para referência do professor: cole aqui o artigo, DOI ou link do PubMed."},
+
+  {modulo:"Técnica Cirúrgica", titulo:"Estabilidade primária e torque de inserção",
+   conceito:"Travamento mecânico inicial do implante no leito ósseo, percebido no torque de inserção e em testes de estabilidade.",
+   pratica:"Torque alto não é troféu. Torque excessivo pode comprimir osso e prejudicar a cicatrização. Registre o torque final e relacione com a decisão de carga do protocolo da turma.",
+   referencia:"Espaço para referência do professor: cole aqui o artigo, DOI ou link do PubMed."},
+  {modulo:"Técnica Cirúrgica", titulo:"Perfuração com irrigação e controle térmico",
+   conceito:"Sequência de brocas com irrigação abundante para preparar o leito sem aquecer o osso além do limite de viabilidade celular.",
+   pratica:"Broca cega, pressão excessiva e pouca irrigação aquecem o leito. Confira afiação, velocidade e fluxo de soro antes de começar, não durante o problema.",
+   referencia:"Espaço para referência do professor: cole aqui o artigo, DOI ou link do PubMed."},
+  {modulo:"Técnica Cirúrgica", titulo:"Deiscência e fenestração: reconhecer e decidir",
+   conceito:"Deiscência é exposição da superfície do implante na crista. Fenestração é janela óssea lateral com crista preservada.",
+   pratica:"Meça e fotografe o defeito, avalie necessidade de enxerto e membrana conforme o protocolo e registre a decisão no prontuário com justificativa.",
+   referencia:"Espaço para referência do professor: cole aqui o artigo, DOI ou link do PubMed."},
+
+  {modulo:"Prótese sobre Implante", titulo:"Platform switching e espaço biológico",
+   conceito:"Componente protético de diâmetro menor que a plataforma do implante, afastando a junção da crista óssea e ajudando a preservar o osso marginal.",
+   pratica:"Escolha componente compatível com o sistema e confira assentamento radiográfico. Componente mal assentado simula falha biológica que é, na verdade, mecânica.",
+   referencia:"Espaço para referência do professor: cole aqui o artigo, DOI ou link do PubMed."},
+  {modulo:"Prótese sobre Implante", titulo:"Prótese protocolo e conceito All-on-4",
+   conceito:"Reabilitação fixa de arcada completa sobre implantes, classicamente quatro implantes com os posteriores inclinados para aproveitar osso disponível.",
+   pratica:"Indicação depende de quantidade e qualidade óssea, espaço protético, oclusão e capacidade de higiene e manutenção do paciente. Nem toda arcada é caso de protocolo imediato.",
+   referencia:"Espaço para referência do professor: cole aqui o artigo, DOI ou link do PubMed."},
+  {modulo:"Prótese sobre Implante", titulo:"Carga imediata: critério, não pressa",
+   conceito:"Instalação da prótese provisória em curto prazo após a cirurgia, quando estabilidade e condições oclusais permitem.",
+   pratica:"Carga imediata exige estabilidade primária adequada, controle oclusal e paciente orientado. Sem critério, o provisório vira sobrecarga e compromete a osseointegração.",
+   referencia:"Espaço para referência do professor: cole aqui o artigo, DOI ou link do PubMed."},
+
+  {modulo:"Complicações e Peri-implantite", titulo:"Mucosite peri-implantar: fase reversível",
+   conceito:"Inflamação dos tecidos moles ao redor do implante, com sangramento à sondagem, sem perda óssea progressiva além da remodelação inicial.",
+   pratica:"Mucosite é janela de intervenção: remoção de biofilme, ajuste de higiene e revisão de fatores retentivos. Tratar cedo evita evolução para peri-implantite.",
+   referencia:"Espaço para referência do professor: cole aqui o artigo, DOI ou link do PubMed."},
+  {modulo:"Complicações e Peri-implantite", titulo:"Peri-implantite: diagnóstico com sondagem e imagem",
+   conceito:"Inflamação com perda óssea progressiva ao redor do implante, associada a biofilme, histórico periodontal e fatores de risco do paciente.",
+   pratica:"Compare sondagem e radiografia com registros anteriores do mesmo implante. Sem linha de base, qualquer medida isolada vira chute diagnóstico.",
+   referencia:"Espaço para referência do professor: cole aqui o artigo, DOI ou link do PubMed."},
+  {modulo:"Complicações e Peri-implantite", titulo:"Manutenção peri-implantar programada",
+   conceito:"Revisões periódicas com sondagem, controle de biofilme, avaliação protética e imagem quando indicada.",
+   pratica:"Paciente de implante sem manutenção é complicação anunciada. Agende retorno já na entrega da prótese e registre parâmetros para comparação futura.",
+   referencia:"Espaço para referência do professor: cole aqui o artigo, DOI ou link do PubMed."},
+
+  {modulo:"Farmacologia, Biossegurança e Sedação e Laserterapia", titulo:"Biossegurança cirúrgica sem atalho",
+   conceito:"Barreiras, campo estéril, instrumental processado e fluxo de material reduzem contaminação do leito cirúrgico.",
+   pratica:"Confira validade e integridade dos pacotes antes de abrir. Quebrou a cadeia estéril, reconheça, troque o material e registre. Pressa não esteriliza.",
+   referencia:"Espaço para referência do professor: cole aqui o artigo, DOI ou link do PubMed."},
+  {modulo:"Farmacologia, Biossegurança e Sedação e Laserterapia", titulo:"Sedação consciente com óxido nitroso",
+   conceito:"Técnica de controle de ansiedade em que o paciente permanece acordado, responsivo e com reflexos preservados, quando bem indicada e monitorada.",
+   pratica:"Indicação, contraindicações e monitorização seguem protocolo e habilitação específica. Sedação não compensa anestesia local mal executada.",
+   referencia:"Espaço para referência do professor: cole aqui o artigo, DOI ou link do PubMed."},
+  {modulo:"Farmacologia, Biossegurança e Sedação e Laserterapia", titulo:"Laserterapia de baixa potência no pós-operatório",
+   conceito:"Recurso complementar estudado para modulação inflamatória, conforto e cicatrização, com parâmetros dependentes do equipamento e do objetivo.",
+   pratica:"Laser é coadjuvante, não substitui técnica cirúrgica, sutura bem feita e orientação pós-operatória. Registre parâmetros utilizados no prontuário.",
+   referencia:"Espaço para referência do professor: cole aqui o artigo, DOI ou link do PubMed."}
+];
+
+const GLOSSARIO = [
+  {termo:"Osseointegração", definicao:"Contato direto entre osso vivo e superfície do implante, sem tecido fibroso interposto, obtido durante a cicatrização."},
+  {termo:"Estabilidade primária", definicao:"Travamento mecânico inicial do implante no leito ósseo logo após a instalação, antes da formação de osso novo."},
+  {termo:"Torque de inserção", definicao:"Força de rotação necessária para assentar o implante, registrada em Ncm e relacionada à estabilidade primária."},
+  {termo:"Carga imediata", definicao:"Instalação de prótese provisória em curto prazo após a cirurgia, somente quando estabilidade e oclusão permitem."},
+  {termo:"Platform switching", definicao:"Uso de componente protético de diâmetro menor que a plataforma do implante para preservar o osso marginal."},
+  {termo:"Espaço biológico", definicao:"Dimensão dos tecidos moles supracrestais que se organiza ao redor do implante e do componente protético."},
+  {termo:"Mucosa queratinizada", definicao:"Faixa de mucosa firme e queratinizada ao redor do implante, importante para selamento e higiene."},
+  {termo:"Deiscência", definicao:"Exposição da superfície do implante por perda da parede óssea na região da crista."},
+  {termo:"Fenestração", definicao:"Janela de exposição do implante na parede óssea lateral, com a crista óssea preservada."},
+  {termo:"Enxerto autógeno", definicao:"Enxerto ósseo do próprio paciente, considerado referência biológica por conter células e fatores do doador."},
+  {termo:"Enxerto xenógeno", definicao:"Biomaterial de origem animal processado, usado como arcabouço para formação óssea no defeito."},
+  {termo:"Levantamento de seio maxilar", definicao:"Procedimento para ganhar altura óssea na região posterior da maxila elevando a membrana do seio e enxertando o espaço."},
+  {termo:"Mucosite peri-implantar", definicao:"Inflamação reversível dos tecidos moles ao redor do implante, sem perda óssea progressiva."},
+  {termo:"Peri-implantite", definicao:"Inflamação com perda óssea progressiva ao redor do implante, associada principalmente a biofilme e fatores de risco."},
+  {termo:"Prótese protocolo", definicao:"Prótese fixa de arcada completa parafusada sobre implantes, removível apenas pelo profissional."},
+  {termo:"All-on-4", definicao:"Conceito de reabilitação de arcada completa sobre quatro implantes, com os posteriores inclinados para melhor distribuição."},
+  {termo:"Planejamento reverso", definicao:"Planejamento que começa pela posição final da prótese e só depois define posição, número e desenho dos implantes."},
+  {termo:"Guia cirúrgico", definicao:"Dispositivo que transfere o planejamento para a cirurgia, orientando posição e angulação das perfurações."}
+];
+
+const CHECKLIST = [
+  {grupo:"Anamnese sistêmica", itens:[
+    {texto:"Doenças sistêmicas revisadas", detalhe:"Diabetes, hipertensão, doenças ósseas, imunossupressão e histórico de radioterapia."},
+    {texto:"Tabagismo e hábitos registrados", detalhe:"Quantidade, tempo de uso e orientação registrada no prontuário."},
+    {texto:"Alergias confirmadas", detalhe:"Medicamentos, látex e materiais, com reação descrita."}
+  ]},
+  {grupo:"Medicamentos de alerta", itens:[
+    {texto:"Lista completa de medicamentos", detalhe:"Nome, dose, tempo de uso e quem prescreveu."},
+    {texto:"Bisfosfonatos e antirreabsortivos avaliados", detalhe:"Via, tempo de uso e necessidade de contato com o médico assistente."},
+    {texto:"Anticoagulantes e antiagregantes avaliados", detalhe:"Conduta individualizada, sem suspensão por conta própria."}
+  ]},
+  {grupo:"Exames de imagem e planejamento", itens:[
+    {texto:"Tomografia analisada nos três planos", detalhe:"Altura, espessura e relação com estruturas nobres medidas e registradas."},
+    {texto:"Planejamento reverso concluído", detalhe:"Posição protética definida antes da posição do implante."},
+    {texto:"Guia cirúrgico conferido", detalhe:"Assentamento testado e compatibilidade com o sistema verificada."},
+    {texto:"Consentimento e orçamento explicados", detalhe:"Riscos, alternativas, tempos e manutenção compreendidos pelo paciente."}
+  ]},
+  {grupo:"Biossegurança e preparo cirúrgico", itens:[
+    {texto:"Instrumental e pacotes conferidos", detalhe:"Validade, integridade e cadeia estéril verificadas antes de abrir."},
+    {texto:"Implante e componentes separados", detalhe:"Diâmetro, comprimento e componentes reservas disponíveis na sala."},
+    {texto:"Irrigação e motor testados", detalhe:"Fluxo de soro, velocidade e torque programados conforme o protocolo."}
+  ]},
+  {grupo:"Orientações pós-operatórias", itens:[
+    {texto:"Orientações escritas entregues", detalhe:"Higiene, alimentação, medicação prescrita e sinais de alerta explicados."},
+    {texto:"Retorno agendado", detalhe:"Remoção de sutura, revisão e manutenção programadas com data."},
+    {texto:"Registro do procedimento completo", detalhe:"Torque final, lote do implante, intercorrências e decisões anotados."}
+  ]}
+];
+
+/* Referências: exemplos para o professor preencher.
+   Substitua titulo, autores, ano, resumo e link por leituras
+   oficiais conferidas. Não publique DOI sem conferir. */
+const ARTIGOS = [
+  {etiqueta:"Exemplo para preencher", titulo:"Título do artigo ou revisão sistemática da turma",
+   meta:"Autores, periódico e ano a preencher pelo professor",
+   resumo:"Resumo de estudo em três linhas: pergunta do artigo, achado principal e o que muda na prática clínica do aluno.",
+   link:"", linkTexto:"Cole aqui o link do PubMed ou DOI conferido"},
+  {etiqueta:"Exemplo para preencher", titulo:"Seminário do módulo: tema a definir",
+   meta:"Turma, data e responsável a preencher pelo professor",
+   resumo:"Espaço para registrar a conclusão do seminário e a leitura obrigatória da semana seguinte.",
+   link:"", linkTexto:"Cole aqui o link da leitura oficial"},
+  {etiqueta:"Exemplo para preencher", titulo:"Protocolo clínico da instituição",
+   meta:"Documento interno a preencher pelo professor",
+   resumo:"Espaço para linkar o protocolo vigente de planejamento, cirurgia ou manutenção usado nas clínicas da escola.",
+   link:"", linkTexto:"Cole aqui o link do documento oficial"}
+];
+
+/* ======== Lógica da página, em geral não precisa editar ======== */
+const $ = (s) => document.querySelector(s);
+const normalizar = (t) => (t || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+let moduloAtual = "Todos";
+let buscaAtual = "";
+
+function combina(texto){ return !buscaAtual || normalizar(texto).includes(normalizar(buscaAtual)); }
+
+function renderTabs(){
+  $("#tabs").innerHTML = MODULOS.map(m =>
+    `<button class="tab" type="button" role="tab" data-modulo="${m}" aria-selected="${m===moduloAtual}">${m}</button>`
+  ).join("");
+  document.querySelectorAll(".tab").forEach(b => b.addEventListener("click", () => {
+    moduloAtual = b.dataset.modulo; renderTabs(); renderCards();
+  }));
+}
+
+function renderCards(){
+  const lista = CARDS.filter(c =>
+    (moduloAtual === "Todos" || c.modulo === moduloAtual) &&
+    combina(c.modulo + " " + c.titulo + " " + c.conceito + " " + c.pratica)
+  );
+  $("#cards").innerHTML = lista.map(c => `
+    <article class="card">
+      <span class="modulo">${c.modulo}</span>
+      <h3>${c.titulo}</h3>
+      <p><span class="rotulo">Conceito-chave</span><br>${c.conceito}</p>
+      <p><span class="rotulo">Ponto crítico na prática</span><br>${c.pratica}</p>
+      <p class="ref">${c.referencia}</p>
+    </article>`).join("");
+  $("#cards-vazio").style.display = lista.length ? "none" : "block";
+}
+
+function renderGlossario(){
+  const lista = GLOSSARIO.filter(g => combina(g.termo + " " + g.definicao));
+  $("#glossario-lista").innerHTML = lista.map(g => `
+    <article class="termo"><h3>${g.termo}</h3><p>${g.definicao}</p></article>`).join("");
+  $("#glossario-vazio").style.display = lista.length ? "none" : "block";
+}
+
+function renderChecklist(){
+  $("#checklist-lista").innerHTML = CHECKLIST.map((g, gi) => {
+    const itens = g.itens.map((item, ii) => ({item, ii})).filter(({item}) => combina(g.grupo + " " + item.texto + " " + item.detalhe));
+    if (!itens.length) return "";
+    return `<div class="check-grupo"><h3>${g.grupo}</h3>` + itens.map(({item, ii}) => `
+      <label class="check-item">
+        <input type="checkbox" data-grupo="${gi}" data-item="${ii}">
+        <span>${item.texto}<small>${item.detalhe}</small></span>
+      </label>`).join("") + `</div>`;
+  }).join("");
+  atualizarProgresso();
+}
+
+function itensMarcados(){
+  return Array.from(document.querySelectorAll('#checklist-lista input[type="checkbox"]:checked'))
+    .map(c => CHECKLIST[+c.dataset.grupo].itens[+c.dataset.item].texto);
+}
+function totalItens(){ return CHECKLIST.reduce((s,g) => s + g.itens.length, 0); }
+function atualizarProgresso(){
+  const n = itensMarcados().length;
+  $("#check-progresso").textContent = n + " de " + totalItens() + " itens marcados nesta revisão de estudo.";
+}
+
+function renderArtigos(){
+  $("#artigos-lista").innerHTML = ARTIGOS.map(a => `
+    <article class="artigo">
+      <span class="meta">${a.etiqueta}</span>
+      <h3>${a.titulo}</h3>
+      <p class="meta">${a.meta}</p>
+      <p>${a.resumo}</p>
+      <p>${a.link ? `<a href="${a.link}" target="_blank" rel="noopener">${a.linkTexto}</a>` : a.linkTexto}</p>
+    </article>`).join("");
+}
+
+function aplicarBusca(){
+  buscaAtual = $("#busca").value.trim();
+  renderCards(); renderGlossario(); renderChecklist();
+  $("#busca-status").textContent = buscaAtual
+    ? "Filtrando trilhas, glossário e checklist por: " + buscaAtual
+    : "A busca filtra trilhas, glossário e checklist nesta página, sem sair do portal.";
+}
+
+$("#busca").addEventListener("input", aplicarBusca);
+$("#busca-form").addEventListener("submit", (e) => { e.preventDefault(); aplicarBusca(); document.querySelector("#trilhas").scrollIntoView({behavior:"smooth"}); });
+document.addEventListener("change", (e) => { if (e.target.matches('#checklist-lista input[type="checkbox"]')) atualizarProgresso(); });
+
+$("#btn-limpar").addEventListener("click", () => {
+  document.querySelectorAll('#checklist-lista input[type="checkbox"]').forEach(c => c.checked = false);
+  atualizarProgresso();
+  $("#copia-status").textContent = "Marcações limpas. Pronto para a próxima revisão.";
+});
+
+$("#btn-copiar").addEventListener("click", async () => {
+  const marcados = itensMarcados();
+  const linhas = ["Checklist pré-operatório de estudo, Portal de Implantodontia",
+    "Marcados: " + marcados.length + " de " + totalItens(), ""];
+  CHECKLIST.forEach(g => {
+    linhas.push(g.grupo + ":");
+    g.itens.forEach(item => linhas.push((marcados.includes(item.texto) ? "[x] " : "[ ] ") + item.texto));
+    linhas.push("");
+  });
+  linhas.push("Uso educativo. Não substitui prontuário, protocolo da instituição nem supervisão presencial.");
+  const texto = linhas.join("\n");
+  try {
+    await navigator.clipboard.writeText(texto);
+    $("#copia-status").textContent = "Resumo copiado. Cole no seu caderno de estudo.";
+  } catch (e) {
+    const ta = document.createElement("textarea");
+    ta.value = texto; document.body.appendChild(ta); ta.select();
+    document.execCommand("copy"); ta.remove();
+    $("#copia-status").textContent = "Resumo copiado. Cole no seu caderno de estudo.";
+  }
+});
+
+renderTabs(); renderCards(); renderGlossario(); renderChecklist(); renderArtigos();
+</script>
+</body>
+</html>
